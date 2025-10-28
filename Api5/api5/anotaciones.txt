@@ -1,0 +1,28 @@
+todas las variables de php inician con $
+
+una api lo que hace es retornar 
+
+
+
+
+nombre tarea
+responsable 
+
+pero cuando se le de a agregar debe mandar esa info a la api y ahí sí volver a consultar los datos y mostrarlos
+
+
+
+
+
+requiere funcionar el boton de que cuando le de agregar envíe la tarea a la url y se cree la tarea y actualice en la app. esa es la tarea calificable y el parcial de 8 días 
+
+
+si quieren de una vez hacer la opción de editar y que se vuelvan a poner los valores en los campos y actualice bienvenido sea
+
+
+
+
+
+
+
+## investigar: angular nodejs con express
