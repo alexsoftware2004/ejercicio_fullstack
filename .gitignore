@@ -1,0 +1,45 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node / Vite / React
+node_modules/
+react/inicio/node_modules/
+dist/
+react/inicio/dist/
+*.local
+.env*
+!.env.example
+
+# Laravel / PHP
+Api5/api5/vendor/
+Api5/api5/node_modules/
+Api5/api5/storage/*.key
+Api5/api5/storage/app/public/
+Api5/api5/storage/framework/cache/*
+Api5/api5/storage/framework/sessions/*
+Api5/api5/storage/framework/testing/*
+Api5/api5/storage/framework/views/*
+Api5/api5/storage/logs/*
+Api5/api5/public/storage
+Api5/api5/.env
+Api5/api5/.phpunit.cache/
+
+# Composer / PHPUnit
+composer.phar
+.phpunit.result.cache
+
+# Coverage
+coverage/
+.clover
+.php-cs-fixer.cache
+
+# Misc
+*.pid
+*.seed
+*.orig
